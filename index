@@ -1,0 +1,31 @@
+<!DOCTYPE html> <html lang="zh-TW"> <head>
+    <meta charset="UTF-8"> <title>座位查詢系統｜2026TIFA</title> <style> /* ...這裡原本包著 CSS 負責排版美觀，我們這次先跳過... */ </style>
+  </head>
+
+  <body>
+    <script> /* ...這裡原本包著 JavaScript 負責互動邏輯，這次先跳過... */ </script>
+  </body>
+
+</html> ```
+
+#### 第二層：Body 裡面的「三個主要畫面」
+剛剛提到，這個系統有三個畫面。在 HTML 中，我們最常用 `<div>`（Division，區塊）來把東西包裝成一個一個的群組。
+
+你可以把 `<div>` 想像成一個「紙箱」。在這個網頁的 `<body>` 裡，作者放了三個大紙箱（三個頁面）：
+
+```html
+<body>
+
+  <div id="page-lookup" class="page active">
+    <h1>座位查詢</h1>
+    </div>
+
+  <div id="page-pw" class="page">
+    <p>工作人員登入</p>
+    </div>
+
+  <div id="page-admin" class="page">
+    <p>工作人員查詢</p>
+    </div>
+
+</body>
